@@ -1,7 +1,7 @@
 ```python
 class Ayank:
     def __init__(self):
-        self.name = "Ayank"
+        self.name = "Ayank Kumar Giri"
         self.role = ["AI/ML Developer", "Full Stack Developer"]
         self.interests = ["Artificial Intelligence", "Machine Learning",
                           "Web Development", "Problem Solving"]
